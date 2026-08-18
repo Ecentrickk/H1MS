@@ -1,0 +1,1 @@
+FastAPI-based hospital management and electronic medical records backend providing authentication, patient/consultation/prescription/billing/pharmacy/admin endpoints with PDF generation and WhatsApp notification integration backed by MongoDB.

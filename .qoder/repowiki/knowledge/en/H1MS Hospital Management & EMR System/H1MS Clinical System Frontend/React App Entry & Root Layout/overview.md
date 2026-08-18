@@ -1,0 +1,1 @@
+Bootstraps the React application, mounts the root component into the DOM, and defines the top-level routing, authentication context, and dashboard layout shell for the H1MS clinical system.

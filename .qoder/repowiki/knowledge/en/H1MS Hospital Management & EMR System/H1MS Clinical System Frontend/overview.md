@@ -1,0 +1,1 @@
+React-based clinical management system frontend that wires role-based dashboards, authentication context, and shared layout components into a single routed application powered by Tailwind CSS and Axios.

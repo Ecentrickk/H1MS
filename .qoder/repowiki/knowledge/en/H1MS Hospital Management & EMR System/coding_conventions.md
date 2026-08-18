@@ -1,0 +1,5 @@
+- All public endpoints live under the `/api` router prefix and return JSON bodies defined by Pydantic models.
+- Protected routes enforce identity through the `get_current_user` dependency that decodes a Bearer JWT header.
+- Every write operation is followed by an `audit_logs` insertion via `log_audit_action(user_name, user_role, action, details)`.
+- Asynchronous side effects (WhatsApp notifications, PDF generation) are triggered after successful database writes rather than before.
+- Frontend pages are wrapped in `DashboardLayout` which composes `Sidebar`, `Header`, and the global `WhatsAppDrawer` component.

@@ -1,0 +1,1 @@
+React 18 with `ReactDOM.createRoot`, React Router v6 (`BrowserRouter`, `Routes`, `Route`, `Navigate`), Tailwind CSS via `@tailwind` directives, Sonner for toast notifications, and a custom `AuthProvider` context for authentication state.

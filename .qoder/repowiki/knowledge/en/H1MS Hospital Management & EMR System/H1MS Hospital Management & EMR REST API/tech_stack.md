@@ -1,0 +1,1 @@
+FastAPI 0.110.1 + Uvicorn ASGI server, Motor async MongoDB driver (PyMongo 4.6.3), Pydantic v2 for request validation, PyJWT HS256 for bearer tokens, bcrypt for password hashing, python-dotenv for configuration, ReportLab for PDF generation, and requests for the smoke test script.

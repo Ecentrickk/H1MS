@@ -1,0 +1,1 @@
+Backend URL is configured via the `REACT_APP_BACKEND_URL` environment variable; if unset it defaults to `http://localhost:8000/api`. Quick-login demo accounts are pre-populated (doctor, receptionist, accountant, pharmacist, admin) with hardcoded credentials for development use.

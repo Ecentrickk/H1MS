@@ -1,0 +1,5 @@
+- Dashboard routes share a common `DashboardLayout` wrapper that injects Sidebar, Header, main content area, and WhatsAppDrawer, keeping per-role dashboards minimal.
+- Protected routes use `useAuth()` from `./context/AuthContext` to guard access, redirecting unauthenticated users to `/login` via `<Navigate replace />`.
+- Global UI state such as dark mode and WhatsApp drawer visibility is managed locally within `DashboardLayout` and passed down as props to child components like Header.
+- Styling relies on Tailwind utility classes with `dark:` variants for theme switching, and custom CSS is scoped under `@layer base` or named class selectors (e.g., `.tabular-nums`, `.pulse-badge`).
+- Navigation uses programmatic `<Navigate to="..." replace />` for both initial redirects and route guards rather than imperative router calls.

@@ -1,0 +1,5 @@
+- Authentication state and actions are exposed through a React Context (`AuthContext`) with a custom `useAuth` hook rather than prop drilling.
+- JWT tokens are persisted in `localStorage` under the fixed key `h1ms_token` and attached to every request via an Axios request interceptor as a `Bearer` header.
+- API calls go through the centralized `api` Axios instance with JSON content type, keeping endpoint URLs relative to the configured base URL.
+- User feedback during async operations uses `sonner` toast notifications for both success and error messages.
+- Role-based post-login routing is handled inline with conditional `navigate` calls based on the `userData.role` returned from the login response.

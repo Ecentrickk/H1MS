@@ -1,0 +1,1 @@
+Backend runs via `python main.py` from `backend/` (reads `.env` for `JWT_SECRET` and `CORS_ORIGINS`); frontend runs via `npm start` from `frontend/` and proxies API calls to the FastAPI server's `/api` prefix.

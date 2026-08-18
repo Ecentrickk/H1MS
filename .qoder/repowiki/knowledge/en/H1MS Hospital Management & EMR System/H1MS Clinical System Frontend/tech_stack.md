@@ -1,0 +1,1 @@
+React 18 with react-router-dom v6 for routing, Axios for HTTP calls, Tailwind CSS 3 + PostCSS for styling, Sonner for toast notifications, Recharts for charts, and lucide-react icons — all managed through Create React App (`react-scripts`).

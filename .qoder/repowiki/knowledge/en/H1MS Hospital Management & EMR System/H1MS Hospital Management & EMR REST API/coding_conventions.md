@@ -1,0 +1,6 @@
+- Every route handler that mutates state calls `log_audit_action(current_user['name'], current_user['role'], ACTION_CODE, details)` to record an immutable audit entry in the `audit_logs` collection.
+- Generated identifiers follow a `<prefix>-<uuid_hex[:8]>` pattern (e.g. `usr-`, `pat-`, `apt-`, `cst-`, `rx-`, `lab-`, `inv-`, `wa-`) created via `uuid.uuid4().hex[:8]`.
+- All database queries use the global `db.<collection>` motor client with `_id` projection excluded (`{"_id": 0}`) when returning documents to clients.
+- Request payloads are validated through Pydantic `BaseModel` classes defined near the top of `main.py` (e.g. `LoginRequest`, `PatientCreateRequest`, `PrescriptionCreateRequest`) and injected as function parameters.
+- Protected routes obtain the authenticated user via `Depends(get_current_user)`, which extracts the Bearer token from the `Authorization` header and decodes it with HS256 against `JWT_SECRET`.
+- Side effects such as WhatsApp notifications are triggered through static methods on `WhatsAppNotificationEngine` immediately after the primary database write, keeping them fire-and-forget within the same request.

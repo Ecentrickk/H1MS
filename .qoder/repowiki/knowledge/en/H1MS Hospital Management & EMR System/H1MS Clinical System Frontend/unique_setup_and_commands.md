@@ -1,0 +1,1 @@
+Standard Create React App workflow: `npm start` to run the dev server, `npm run build` for production builds, `npm test` for tests. The app targets modern browsers per the `browserslist` config.

@@ -1,0 +1,65 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: en-US
+branch: Q0DeR-MaG1C-BrAnCh-Fo2-NoN-GiT-Or-No-C0MmIt
+nodes_managed: true
+exported_at: "2026-07-25T16:42:35Z"
+modules:
+    "":
+        dir_name: H1MS Hospital Management & EMR System
+        title: H1MS Hospital Management & EMR System
+        scope:
+            - backend/
+            - frontend/
+        source_files: []
+        children:
+            - backend
+            - frontend
+        depends_on: []
+        related_to: []
+    backend:
+        dir_name: H1MS Hospital Management & EMR REST API
+        title: H1MS Hospital Management & EMR REST API
+        scope:
+            - backend/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: frontend/auth_login
+    frontend:
+        dir_name: H1MS Clinical System Frontend
+        title: H1MS Clinical System Frontend
+        scope:
+            - frontend/
+        source_files: []
+        children:
+            - frontend/app_entry
+            - frontend/auth_login
+        depends_on: []
+        related_to: []
+    frontend/app_entry:
+        dir_name: React App Entry & Root Layout
+        title: React App Entry & Root Layout
+        scope:
+            - frontend/src/App.js
+            - frontend/src/index.js
+            - frontend/src/index.css
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: frontend/auth_login
+    frontend/auth_login:
+        dir_name: User Authentication & Login
+        title: User Authentication & Login
+        scope:
+            - frontend/src/pages/LoginPage.js
+            - frontend/src/context/AuthContext.js
+            - frontend/src/services/api.js
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: backend
+            - path: frontend/app_entry

@@ -1,0 +1,1 @@
+The app expects an HTML document with an element whose id is `root` (mounted via `document.getElementById('root')`). Dark mode is enabled by default through the `isDarkMode` state initialized to `true` in `DashboardLayout`.

@@ -1,0 +1,1 @@
+React with hooks (`useState`, `useEffect`, `useContext`), `react-router-dom` for navigation, `axios` for HTTP requests, `lucide-react` icons, and `sonner` for toast notifications. JWT-based authentication stored in browser `localStorage`.

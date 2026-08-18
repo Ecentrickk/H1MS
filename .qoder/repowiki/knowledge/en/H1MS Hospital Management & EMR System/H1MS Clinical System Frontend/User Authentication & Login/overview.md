@@ -1,0 +1,1 @@
+React-based login page and authentication context that authenticates users against a backend API, persists JWT tokens in localStorage, and manages authenticated user state across the application.

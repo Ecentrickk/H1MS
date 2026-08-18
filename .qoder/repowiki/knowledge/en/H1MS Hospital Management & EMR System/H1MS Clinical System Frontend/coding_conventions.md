@@ -1,0 +1,5 @@
+- Role-based dashboards follow a consistent file-per-role pattern under `src/pages/` with named exports consumed by `App.js` routes.
+- All API calls are funneled through the centralized `services/api.js` module rather than ad-hoc fetch/axios calls in components.
+- Authentication state is accessed exclusively via the `useAuth` hook from `context/AuthContext`, never via local component state.
+- Every authenticated route is wrapped in the shared `DashboardLayout` component that provides Sidebar, Header, and WhatsAppDrawer.
+- Styling uses Tailwind utility classes consistently across components, with dark mode controlled by a single `isDarkMode` state at the layout root.

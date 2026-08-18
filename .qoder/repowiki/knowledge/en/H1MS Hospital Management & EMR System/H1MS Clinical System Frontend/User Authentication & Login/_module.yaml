@@ -1,0 +1,12 @@
+schema_version: 1
+module_path: frontend/auth_login
+title: User Authentication & Login
+scope:
+    - frontend/src/pages/LoginPage.js
+    - frontend/src/context/AuthContext.js
+    - frontend/src/services/api.js
+source_files: []
+depends_on: []
+related_to:
+    - path: backend
+    - path: frontend/app_entry

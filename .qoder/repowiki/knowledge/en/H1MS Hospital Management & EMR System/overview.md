@@ -1,0 +1,1 @@
+Full-stack hospital management and electronic medical records system pairing a FastAPI backend REST API with a React frontend, unified by JWT-based authentication and a shared patient-centric data model.

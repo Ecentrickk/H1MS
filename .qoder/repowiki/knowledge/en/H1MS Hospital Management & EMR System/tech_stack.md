@@ -1,0 +1,1 @@
+Python 3 + FastAPI + Pydantic + Motor (async MongoDB) on the backend; React 18 + React Router v6 + Tailwind CSS + Axios on the frontend; JWT (HS256) for cross-process authentication; pdfkit for document generation; pywhatkit for WhatsApp notifications.
